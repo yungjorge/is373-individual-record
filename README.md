@@ -53,3 +53,37 @@ The main decisions are an evidence-first portfolio layout and keeping the existi
 **Assignment:** Review 1 - Plan - Individual Portfolio + Individual RAG App; 100 points; one Canvas text entry with the two sections above. The user supplied November 17, 2026, 1:00 PM Eastern as the deadline. This update was prepared after that time and is not backdated. Canvas submission is still the student's action.
 
 **Status vocabulary:** planned; implemented (source inspected); locally tested (executed and dated); CI-tested (linked successful run); production-verified (dated hosted evidence). Historical November 12/15 checks are not November 17 reruns. No public Stoic deployment or human validation of AI findings is claimed.
+
+## Progress update — December 10, 2026
+
+The material above remains the original Review 1 Plan-stage record. This dated
+update adds later delivery evidence without rewriting what was known then.
+
+The portfolio is now hosted on [Vercel](https://jorge-sanchez-portfolio-one.vercel.app).
+The old nip.io address above is historical. Stoic Companion remains the individual
+RAG project and keeps its homepage feature; its current
+[public guest demo](https://stoic-companion-jet.vercel.app/) is linked from Work.
+The original career, portfolio, and retrieval research remains intact.
+
+[MarketForge AI](https://jorge-sanchez-portfolio-one.vercel.app/work/marketforge-ai)
+is now a featured **group project**, attributed to Jorge Sanchez and Peter
+Balasis. It is an agentic commerce platform with a hosted authenticated app,
+original AI artwork, deterministic personalization, PostgreSQL/pgvector, durable
+jobs, and a live Printify/Etsy pilot. The case study explains my direction and
+AI-assisted engineering work and Peter's documented testing and review work.
+
+Evidence: [portfolio PR #1](https://github.com/yungjorge/is373-practical-test/pull/1),
+[public technical and image-provenance notes](https://github.com/yungjorge/is373-practical-test/blob/feat/marketforge-portfolio-case-study/docs/marketforge-evidence.md),
+and [MarketForgeAI storefront](https://www.etsy.com/shop/MarketForgeAI).
+The portfolio deployment passed 14 local Chromium tests, lint, TypeScript,
+formatting, and a Docker production build. A fresh unauthenticated production
+browser verified discovery, case-study rendering, all ten images, desktop/mobile
+layouts, the public evidence link, zero axe violations, and health HTTP 200.
+The portfolio PR is draft; publication used the existing Vercel CLI workflow.
+
+MarketForge is a live pilot with manual personalization and production approval.
+Real customer delivery, physical sample inspection, market demand, autonomous
+fulfillment, authorized Etsy research ingestion, and full operational recovery
+remain unverified or unfinished. No private source or customer data is published.
+This update does not replace the individual RAG project, create another assignment
+report, or claim a new independent usability review or Canvas submission.

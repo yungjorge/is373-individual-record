@@ -35,3 +35,22 @@ Visitor journey: home → role and promise → case study → code/check evidenc
 Planned usability check: give a new reader the README without explanation; ask him to identify audience, locate one employer-to-project trace and find the next action. Record his actual words and one resulting revision. Keyboard navigation, visible focus, descriptive links, semantic headings, responsive reading and contrast require browser checks when the selected design is implemented.
 
 Historical feedback from a separate peer-review workflow: [Peter's November 16 review, issue #2](https://github.com/yungjorge/is373-individual-record/issues/2), found the multi-document record overwhelming. The README now leads with career goal, app purpose, principal decisions and unfinished work. This implements his suggestion; it does not establish that the planned comprehension/usability check passed.
+
+## Dated implementation progress — December 10, 2026
+
+The design research above remains a historical Plan-stage decision record.
+The implemented [portfolio](https://jorge-sanchez-portfolio-one.vercel.app) now
+uses the approved editorial design, with Stoic Companion retained as the
+individual RAG feature and [MarketForge AI](https://jorge-sanchez-portfolio-one.vercel.app/work/marketforge-ai)
+added as a separately attributed IS373 group-project case study on Home and Work.
+
+MarketForge presents the business problem, verified stack, accessible architecture,
+eight-stage workflow, actual app captures, three supplier mockups and Etsy links,
+engineering decisions, contributions, and live/limited/remaining status. Its
+private source is summarized through
+[public sanitized evidence](https://github.com/yungjorge/is373-practical-test/blob/feat/marketforge-portfolio-case-study/docs/marketforge-evidence.md).
+See [the dated progress update](../README.md#progress-update--december-10-2026)
+for delivery checks and limitations, and
+[portfolio PR #1](https://github.com/yungjorge/is373-practical-test/pull/1) for the
+reviewable changes. The Vercel deployment was publicly verified; the PR remains
+draft. The planned new-reader usability check above has not been claimed complete.
