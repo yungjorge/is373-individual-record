@@ -87,3 +87,84 @@ fulfillment, authorized Etsy research ingestion, and full operational recovery
 remain unverified or unfinished. No private source or customer data is published.
 This update does not replace the individual RAG project, create another assignment
 report, or claim a new independent usability review or Canvas submission.
+
+## Review 3 Checked Release
+
+Checked December 11, 2026 (Eastern). These observations were made after the
+December 3 deadline and are not presented as an on-time review.
+
+### Review 3 portfolio
+
+The [hosted portfolio](https://jorge-sanchez-portfolio-one.vercel.app/) opened
+in a fresh browser. Home linked to both the individual Stoic Companion case on
+[Work](https://jorge-sanchez-portfolio-one.vercel.app/work#stoic-companion)
+and the [group MarketForge case study](https://jorge-sanchez-portfolio-one.vercel.app/work/marketforge-ai).
+Work showed the individual app's project, source and demo links; the group case
+showed contributions and public sanitized evidence. The home contact email and
+phone links were present. Keyboard Tab reached “Skip to content,” and Enter
+focused the main region. A 390 × 844 browser viewport displayed the Work and
+group-case opening with readable text and no visible horizontal clipping.
+This is a focused browser check, not a complete accessibility audit or a new
+reader's comprehension result. The [career mapping](docs/evidence.md) and
+[portfolio rationale](docs/portfolio.md) remain the research basis.
+
+### Review 3 RAG app
+
+The [public Stoic Companion guest demo](https://stoic-companion-jet.vercel.app/)
+opened. Its health endpoint returned 200 and identified OpenAI embeddings and
+generation; readiness returned 200 with 586 passages. A fresh guest request,
+“What does Epictetus say is within my control?”, failed twice in the hosted UI
+with “The reflection could not be completed. Please retry. No unverified answer
+was saved.” The source-library view showed no passages. A current hosted answer,
+citation, restart-persistence result or successful permission test is therefore
+**not verified** by this check. The public demo should not be described as a
+completed hosted RAG walkthrough until that failure is fixed and retested.
+
+Separately, the independent local checkout ran 52 backend tests successfully
+on December 11. Two offline demo imports each reported the same six approved
+source counts (586 units, 909 chunks); two unapproved editions remained blocked.
+The local status command confirmed six indexed and two not ingested. Equal CLI
+counts alone do not prove vector idempotence; the historical
+[November 12 audit](projects/stoic-companion/docs/LOCAL_VERIFICATION.md)
+contains the actual repeat-ingestion and vector checks. A current local
+`app.verify` audit was not completed: the default audit correctly rejected
+SQLite/local Qdrant, and its local-substitute mode found a missing Alembic
+version in the preexisting local SQLite database. A migration attempt stopped
+on an already-existing table; no database was reset or stamped to hide it.
+Historical live retrieval and citations are in the
+[technical evaluation](projects/stoic-companion/docs/RETRIEVAL_EVALUATION.md),
+and the [source register](projects/stoic-companion/docs/SOURCES_AND_LICENSES.md)
+records rights and exclusions. Historical checks are not current hosted success.
+
+## Review 4 Improve
+
+Checked December 11, 2026 (Eastern). These observations were made after the
+December 10 deadline.
+
+### Review 4 portfolio
+
+[Peter's issue #2](https://github.com/yungjorge/is373-individual-record/issues/2)
+reported that the research record was hard for a non-expert to follow. The
+response put a four-point “Start here” summary ahead of detailed links; the
+[review exchange](docs/review-exchange.md#incoming-review-and-resolution)
+records the feedback, decision and change. The hosted portfolio now exposes
+the individual Stoic work, target business-systems direction, the group
+MarketForge contribution, project links and contact links. The December 11
+keyboard/mobile observations above check navigation and legibility. Peter's
+independent post-change retry and answer to the assignment's role/skill/evidence
+question are not recorded; this cannot be labeled a completed peer retest.
+
+### Review 4 RAG app
+
+The current hosted failure above is a real issue found by attempting a supported
+question and repeating it. The app correctly withheld an unverified answer,
+but the source library and generation path need repair. No current hosted fix
+or same-question successful retry is claimed. Historical targeted corrections
+to four invalid Seneca reference IDs, their regression guard and before/after
+retrieval data are in the
+[evaluation record](projects/stoic-companion/docs/RETRIEVAL_EVALUATION.md#verified-semantic-run--november-12-2026).
+That repair came from the project's own evaluation, not a classmate's
+December peer review. No classmate test of the individual RAG app is documented.
+This stage remains incomplete on the peer-change-retry criterion. AI-assisted
+checking and the portfolio's separate group-project evidence do not substitute
+for that missing individual feedback.
